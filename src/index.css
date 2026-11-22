@@ -1,0 +1,163 @@
+/* Your Global Custom styles of Application */
+body{
+  font-family: "Ubuntu", sans-serif !important;
+  background-color: #f0f7f7 !important;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.app-alert-toast{
+  position: fixed;
+  top: 72px;
+  right: 1rem;
+  z-index: 1100;
+  width: 360px;
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+
+.btn-primary , .bg-primary{
+  background: linear-gradient(45deg,black,blueviolet);
+}
+.btn-secondary , .bg-secondary{
+  background: linear-gradient(45deg,black,purple);
+}
+.btn-success , .bg-success{
+  background: linear-gradient(45deg,black,limegreen);
+}
+.btn-info , .bg-info{
+  background: linear-gradient(45deg,black,lightblue);
+}
+.btn-warning , .bg-warning{
+  background: linear-gradient(45deg,black,orange);
+}
+.btn-danger , .bg-danger{
+  background: linear-gradient(45deg,black,red);
+}
+.btn-light , .bg-light{
+  background: linear-gradient(45deg,darkgray,gray);
+}
+.btn-dark , .bg-dark{
+  background: linear-gradient(45deg,black,darkslategray);
+}
+
+/* ----------------- Landing Page ------------------ */
+.landing-page{
+  position: relative;
+  overflow: hidden;
+  background: white url("assets/img/bg-image.jpg") no-repeat scroll center;
+  background-size: cover;
+  height: calc(100vh - 56px);
+  color: #c8cfcf;
+}
+.landing-background-video{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.developer-list-page{
+  background: white url("assets/img/ss.jpg") no-repeat fixed center;
+  background-size: cover;
+  min-height: calc(100vh - 56px);
+  padding: 1rem 0;
+}
+.developer-list-intro{
+  position: sticky;
+  top: 56px;
+  z-index: 1020;
+  padding: 1rem 0;
+  background-color: rgba(240,247,247,0.95);
+}
+.post-list-intro{
+  position: sticky;
+  top: 56px;
+  z-index: 1020;
+}
+.post-list-intro-content{
+  padding: 1rem 0;
+  background-color: rgba(240,247,247,0.95);
+}
+.post-list-page, .post-details-page{
+  background: white url("assets/img/2.jpg") no-repeat scroll center;
+  background-size: cover;
+  min-height: calc(100vh - 56px);
+  padding: 1rem 0;
+}
+.dashboard-page{
+  position: relative;
+  min-height: calc(100vh - 56px);
+  overflow: hidden;
+}
+.dashboard-background-video{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+.dashboard-content{
+  position: relative;
+  z-index: 1;
+  padding: 1rem 0;
+}
+.auth-page{
+  position: relative;
+  min-height: calc(100vh - 56px);
+  overflow: hidden;
+  padding: 1rem 0;
+}
+.auth-background-video{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+.auth-content{
+  position: relative;
+  z-index: 1;
+}
+.auth-page-centered{
+  display: flex;
+  align-items: center;
+}
+.auth-content-centered{
+  width: 100%;
+}
+.auth-welcome{
+  font-weight: 500;
+}
+.wrapper{
+  position: relative;
+  z-index: 1;
+  background-color: rgba(0,0,0,0.7);
+  height: 100%;
+}
+/* ---------- Custom Button & Background ------------- */
+.btn-teal , .bg-teal{
+  background-color: #114444 !important;
+}
+.text-teal{
+  color: #114444 !important;
+}
+.bg-light-grey , .btn-light-grey{
+  background: linear-gradient(45deg,darkgrey,#add8e6) !important;
+}
+.profile-img{
+  box-shadow: 0 0 10px black;
+}
+table{
+  box-shadow: 0 0 2px #114444;
+}
+.font-weight-bold{
+  font-weight: bold !important;
+}
